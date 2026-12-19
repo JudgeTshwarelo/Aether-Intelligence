@@ -26,8 +26,6 @@
 
 </div>
 
-<div align="center">
-
   <!-- PROJECT BANNER -->
   <!-- Place your banner image at: images/aether-intelligence-banner.png -->
 
@@ -35,8 +33,7 @@
      alt="Aether Intelligence Banner"
      width="100%" />
 
-  <br/>
-
+<div align="center">
 ---
 
 ## About Aether Intelligence
