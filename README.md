@@ -1,3 +1,5 @@
+<div align="center">
+  
   <h1>AETHER INTELLIGENCE</h1>
 
   <h3>Powering Smarter Decisions Beyond Limits.</h3>
@@ -33,7 +35,6 @@
      alt="Aether Intelligence Banner"
      width="100%" />
 
-<div align="center">
 ---
 
 ## About Aether Intelligence
