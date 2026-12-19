@@ -1,15 +1,3 @@
-
-<div align="center">
-
-  <!-- PROJECT BANNER -->
-  <!-- Place your banner image at: images/aether-intelligence-banner.png -->
-
-  <img src="images/Aether Intelligence.png"
-     alt="Aether Intelligence Banner"
-     width="100%" />
-
-  <br/>
-
   <h1>AETHER INTELLIGENCE</h1>
 
   <h3>Powering Smarter Decisions Beyond Limits.</h3>
@@ -37,6 +25,17 @@
   </p>
 
 </div>
+
+<div align="center">
+
+  <!-- PROJECT BANNER -->
+  <!-- Place your banner image at: images/aether-intelligence-banner.png -->
+
+  <img src="images/Aether Intelligence.png"
+     alt="Aether Intelligence Banner"
+     width="100%" />
+
+  <br/>
 
 ---
 
