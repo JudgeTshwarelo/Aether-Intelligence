@@ -4,7 +4,7 @@
   <!-- PROJECT BANNER -->
   <!-- Place your banner image at: images/aether-intelligence-banner.png -->
 
-  <img src="images/aether-intelligence-banner.png"
+  <img src="images/Aether Intelligence.png"
      alt="Aether Intelligence Banner"
      width="100%" />
 
