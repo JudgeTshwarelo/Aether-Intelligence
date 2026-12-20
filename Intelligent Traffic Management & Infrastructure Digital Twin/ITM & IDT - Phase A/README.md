@@ -1,11 +1,10 @@
-# AETHER INTELLIGENCE
-## Intelligent Traffic Management & Smart Infrastructure Digital Twin
+# AETHER INTELLIGENCE - Intelligent Traffic Management & Smart Infrastructure Digital Twin
 
-### AI • Machine Learning • Digital Twin • Computer Vision • Drone Technology • Smart Infrastructure
+### AI • Machine Learning • Digital Twin • Drone Technology • Smart Infrastructure
 
 > **Powering Smarter Decisions Beyond Limits.**
 
-An open-source research and development project exploring how Artificial Intelligence, Machine Learning, 3D Digital Twin technology, Computer Vision and alternative smart infrastructure can be integrated to address traffic congestion, unreliable traffic signals and infrastructure vulnerability in urban environments.
+A project exploring how Artificial Intelligence, Machine Learning, 3D Digital Twin technology, and alternative smart infrastructure can be integrated to address traffic congestion, unreliable traffic signals and infrastructure vulnerability in urban environments.
 
 ---
 
@@ -22,37 +21,9 @@ An open-source research and development project exploring how Artificial Intelli
 
 ---
 
-## Table of Contents
-
-1. [Project Overview](#1-project-overview)
-2. [The Problem](#2-the-problem)
-3. [Project Objectives](#3-project-objectives)
-4. [The Proposed Solution](#4-the-proposed-solution)
-5. [Geographical Scope & Digital Twin Environment](#5-geographical-scope--digital-twin-environment)
-6. [3D Environment Development](#6-3d-environment-development)
-7. [Intelligent Traffic Management](#7-intelligent-traffic-management)
-8. [AI & Machine Learning](#8-ai--machine-learning)
-9. [Smart Traffic Signal Infrastructure](#9-smart-traffic-signal-infrastructure)
-10. [Solar & Battery-Powered Drone Technology](#10-solar--battery-powered-drone-technology)
-11. [System Architecture](#11-system-architecture)
-12. [Technology Stack](#12-technology-stack)
-13. [Project Workflow](#13-project-workflow)
-14. [Repository Structure](#14-repository-structure)
-15. [Installation & Setup](#15-installation--setup)
-16. [Running the Project](#16-running-the-project)
-17. [3D Assets & External Resources](#17-3d-assets--external-resources)
-18. [Development Roadmap](#18-development-roadmap)
-19. [Potential Applications](#19-potential-applications)
-20. [Future Development](#20-future-development)
-21. [Contributing](#21-contributing)
-22. [License](#22-license)
-23. [Disclaimer](#23-disclaimer)
-
----
-
 # 1. Project Overview
 
-Aether Intelligence – Intelligent Traffic Management is an ongoing research and development project investigating how intelligent technologies can improve traffic management and the resilience of urban transportation infrastructure.
+Intelligent Traffic Management is an ongoing project investigating how intelligent technologies can improve traffic management and the resilience of urban transportation infrastructure.
 
 The project focuses on developing a 3D Digital Twin of a selected road network in Polokwane, Limpopo, South Africa.
 
@@ -62,18 +33,11 @@ The system explores the integration of:
 
 - 3D Digital Twin Technology.
 - Artificial Intelligence.
-- Machine Learning.
-- Computer Vision.
 - Traffic Simulation.
 - Intelligent Traffic Signal Management.
-- Drone Technology.
-- Solar and Battery-Powered Infrastructure.
+- Drone Technology Infrastructure.
 
 Rather than treating traffic congestion and traffic signal failures as isolated problems, the project approaches them as interconnected infrastructure challenges.
-
-The long-term objective is to investigate how an intelligent traffic management platform can monitor road conditions, analyse traffic patterns, predict congestion and support more adaptive traffic control.
-
-At the same time, the project explores alternative traffic signal infrastructure that could reduce dependence on conventional electrical connections and improve resilience against cable theft and electricity interruptions.
 
 **The central idea:**
 
@@ -120,21 +84,13 @@ When traffic signals stop functioning, intersections may become difficult to nav
 
 ## 2.3 Cable Theft and Infrastructure Vandalism
 
-The theft of electrical cables and damage to public infrastructure create additional challenges for municipalities.
+The theft of electrical cables and damage to public infrastructure create additional challenges for municipalities. Conventional traffic signals often depend on electrical infrastructure connecting them to the municipal power network.
 
-Conventional traffic signals often depend on electrical infrastructure connecting them to the municipal power network.
-
-When cables are stolen or damaged, traffic signals can become inoperable until repairs are completed.
-
-This creates a dependency on physical infrastructure that may be vulnerable to theft, vandalism and environmental damage.
+When cables are stolen or damaged, traffic signals can become inoperable until repairs are completed. This creates a dependency on physical infrastructure that may be vulnerable to theft, vandalism and environmental damage.
 
 ## 2.4 Dependence on Conventional Electricity
 
-Conventional traffic signal infrastructure depends on a reliable electricity supply.
-
-Electricity interruptions can affect the operation of traffic signals and other connected infrastructure.
-
-Alternative energy sources, including solar energy and battery storage, present an opportunity to investigate more resilient traffic signal systems.
+Conventional traffic signal infrastructure depends on a reliable electricity supply. Electricity interruptions can affect the operation of traffic signals and other connected infrastructure.
 
 ## 2.5 Limited Real-Time Traffic Intelligence
 
@@ -151,15 +107,7 @@ Important information includes:
 - Congestion patterns.
 - Historical traffic behaviour.
 
-The project investigates how Artificial Intelligence and Machine Learning can transform these observations into useful traffic intelligence.
-
-### The underlying challenge
-
-The problem is not simply traffic congestion.
-
-It is the combination of:
-
-**Traffic Monitoring → Traffic Intelligence → Traffic Prediction → Adaptive Traffic Management → Infrastructure Resilience**
+The project investigates how 3D Digital Twin, Artificial Intelligence and Machine Learning can transform these observations into useful traffic intelligence.
 
 ---
 
@@ -198,7 +146,7 @@ The Digital Twin serves as the central visualisation and intelligence environmen
 
 It represents the physical road network and provides a platform through which traffic conditions, vehicles, intersections and traffic infrastructure can be monitored and analysed.
 
-The system combines five major components.
+The system combines four major components.
 
 ### 4.1 3D Digital Twin
 
@@ -207,12 +155,10 @@ A virtual representation of the selected road network.
 It includes:
 
 - Roads and road intersections.
-- Surrounding geographical structures.
 - Traffic signal locations.
 - Vehicles.
 - Traffic movement.
 - Congestion visualisation.
-- Infrastructure information.
 
 ### 4.2 Artificial Intelligence
 
@@ -224,28 +170,20 @@ Potential applications include:
 - Congestion detection.
 - Traffic pattern interpretation.
 - Traffic signal decision support.
-- Infrastructure monitoring.
 
-### 4.3 Machine Learning
-
-Machine Learning models investigate patterns within traffic data.
-
-The system aims to explore how historical and observed traffic information can be used to estimate traffic demand and predict congestion.
-
-### 4.4 Computer Vision
+### 4.3 Computer Vision
 
 Computer Vision provides a way to extract useful information from camera footage.
 
 Potential capabilities include:
 
-- Vehicle detection.
-- Vehicle counting.
+- Vehicle detection & counting.
 - Traffic density estimation.
 - Vehicle movement analysis.
 - Queue detection.
 - Intersection monitoring.
 
-### 4.5 Alternative Smart Traffic Infrastructure
+### 4.4 Alternative Smart Traffic Infrastructure
 
 The project explores the development of alternative traffic signal infrastructure using battery-powered and solar-assisted systems.
 
@@ -276,30 +214,9 @@ Rather than attempting to represent an entire city or province, the project begi
 
 ![Polokwane Study Area](images/polokwane-study-area.png)
 
-*Insert the geographical map showing the selected study area and road network.*
-
 **Geographical Data Source:** [ADD OPEN-SOURCE MAP SOURCE LINK]
 
 **Study Area / Map Download:** [ADD MAP DOWNLOAD LINK]
-
-## 5.2 Digital Twin Environment
-
-The Digital Twin is intended to represent the selected geographical environment in three dimensions.
-
-The environment includes:
-
-| Component | Description |
-|---|---|
-| Road Network | Roads, junctions and intersections. |
-| Buildings | Surrounding structures and geographical features. |
-| Vehicles | 3D vehicle models representing traffic. |
-| Traffic Signals | Virtual traffic signal infrastructure. |
-| Intersections | Traffic control and monitoring locations. |
-| Traffic Data | Vehicle counts, density and movement. |
-| Congestion | Visual representation of traffic accumulation. |
-| Drone Assets | Proposed alternative infrastructure platforms. |
-
-The environment is designed to evolve as additional traffic intelligence and simulation capabilities are integrated.
 
 ---
 
@@ -332,33 +249,6 @@ The development workflow involves:
 5. Exporting the final environment in GLB format.
 6. Integrating the GLB environment into the Digital Twin application.
 
-### 3D Conversion Workflow
-
-```text
-OPEN-SOURCE MAP DATA
-         |
-         v
-GEOGRAPHICAL DATA EXTRACTION
-         |
-         v
-      FBX MODEL
-         |
-         v
-       BLENDER
-         |
-         v
-3D MODEL PROCESSING
-         |
-         v
-      GLB EXPORT
-         |
-         v
-   DIGITAL TWIN
-         |
-         v
-TRAFFIC SIMULATION
-```
-
 **3D Conversion Tool:** [Blender](https://www.blender.org/)
 
 **FBX Source / Export Tool:** [ADD TOOL LINK]
@@ -374,14 +264,6 @@ To represent traffic movement within the Digital Twin, the project also incorpor
 These models provide the visual assets required to represent different vehicles within the simulated road environment.
 
 The vehicle assets are imported and integrated into the 3D environment.
-
-Potential vehicle categories include:
-
-- Passenger vehicles.
-- Public transportation vehicles.
-- Commercial vehicles.
-- Emergency vehicles.
-- Other road users where required.
 
 **3D Vehicle Asset Source:** [ADD WEBSITE LINK]
 
@@ -400,8 +282,6 @@ The objective is to move beyond a static 3D model towards an interactive environ
 <!-- ADD DIGITAL TWIN SCREENSHOT HERE -->
 
 ![Traffic Digital Twin Environment](images/traffic-digital-twin.png)
-
-*Insert a screenshot of the 3D Digital Twin.*
 
 ---
 
@@ -800,22 +680,6 @@ The project explores a combination of software engineering, artificial intellige
 - Geographical data extraction tools
 - Road network data
 
-### Backend & Communication
-
-- Python
-- FastAPI
-- REST APIs
-- WebSockets
-
-### Embedded Systems & Hardware
-
-- ESP32
-- Arduino
-- Raspberry Pi
-- Electronic sensors
-- Battery management systems
-- Wireless communication modules
-
 ### Development Tools
 
 - Git
@@ -832,39 +696,23 @@ The project explores a combination of software engineering, artificial intellige
 
 The proposed development process follows a sequence of interconnected stages.
 
-### Stage 01 — Geographical Data Acquisition
+### Stage 01 — Digital Twin Development
 
-Obtain the geographical and road network data for the selected Polokwane study area.
+Obtain the geographical and road network data for the selected Polokwane study area. Process the geographical data and convert the required models into GLB format using Blender. Develop the virtual environment and integrate the road network, vehicles and infrastructure.
 
-### Stage 02 — 3D Environment Preparation
+### Stage 02 — Traffic Simulation
 
-Process the geographical data and convert the required models into GLB format using Blender.
+Introduce vehicles and investigate traffic movement under different simulated conditions. Collect or generate traffic information such as vehicle counts, traffic density and movement patterns.
 
-### Stage 03 — Digital Twin Development
+### Stage 03 — AI & Machine Learning Integration
 
-Develop the virtual environment and integrate the road network, vehicles and infrastructure.
+Investigate models capable of analysing traffic conditions and estimating future traffic demand. Explore adaptive traffic signal control and traffic management decision-making.
 
-### Stage 04 — Traffic Simulation
-
-Introduce vehicles and investigate traffic movement under different simulated conditions.
-
-### Stage 05 — Traffic Data Collection
-
-Collect or generate traffic information such as vehicle counts, traffic density and movement patterns.
-
-### Stage 06 — AI & Machine Learning Integration
-
-Investigate models capable of analysing traffic conditions and estimating future traffic demand.
-
-### Stage 07 — Intelligent Traffic Management
-
-Explore adaptive traffic signal control and traffic management decision-making.
-
-### Stage 08 — Alternative Infrastructure Development
+### Stage 04 — Alternative Infrastructure Development
 
 Investigate battery-powered, solar-assisted traffic signals and drone-supported infrastructure concepts.
 
-### Stage 09 — System Integration
+### Stage 05 — System Integration
 
 Connect the different components into a unified intelligent traffic management architecture.
 
@@ -879,133 +727,6 @@ The proposed structure is:
 ```text
 AETHER-INTELLIGENCE-TRAFFIC-MANAGEMENT/
 │
-├── README.md
-├── LICENSE
-├── .gitignore
-│
-├── images/
-│   ├── traffic-digital-twin-banner.png
-│   ├── polokwane-study-area.png
-│   ├── traffic-digital-twin.png
-│   ├── system-architecture.png
-│   └── drone-concept.png
-│
-│
-├── 01-GEOGRAPHICAL-DATA/
-│   │
-│   ├── source-data/
-│   │   └── README.md
-│   │
-│   ├── processed-data/
-│   │   └── README.md
-│   │
-│   ├── fbx-models/
-│   │   └── README.md
-│   │
-│   ├── glb-models/
-│   │   └── README.md
-│   │
-│   └── README.md
-│
-│
-├── 02-DIGITAL-TWIN/
-│   │
-│   ├── frontend/
-│   │   ├── index.html
-│   │   ├── css/
-│   │   │   └── styles.css
-│   │   ├── js/
-│   │   │   ├── main.js
-│   │   │   ├── scene.js
-│   │   │   ├── vehicles.js
-│   │   │   ├── traffic.js
-│   │   │   └── intersections.js
-│   │   │
-│   │   └── assets/
-│   │       ├── models/
-│   │       └── textures/
-│   │
-│   ├── backend/
-│   │   ├── main.py
-│   │   ├── requirements.txt
-│   │   │
-│   │   ├── api/
-│   │   ├── services/
-│   │   ├── models/
-│   │   └── database/
-│   │
-│   └── README.md
-│
-│
-├── 03-AI-AND-MACHINE-LEARNING/
-│   │
-│   ├── data/
-│   │   ├── raw/
-│   │   └── processed/
-│   │
-│   ├── notebooks/
-│   │
-│   ├── models/
-│   │
-│   ├── training/
-│   │
-│   ├── prediction/
-│   │
-│   └── README.md
-│
-│
-├── 04-COMPUTER-VISION/
-│   │
-│   ├── detection/
-│   ├── tracking/
-│   ├── counting/
-│   ├── video-processing/
-│   └── README.md
-│
-│
-├── 05-TRAFFIC-MANAGEMENT/
-│   │
-│   ├── congestion-analysis/
-│   ├── traffic-prediction/
-│   ├── signal-control/
-│   ├── intersection-management/
-│   └── README.md
-│
-│
-├── 06-SMART-INFRASTRUCTURE/
-│   │
-│   ├── traffic-signals/
-│   ├── solar-power/
-│   ├── battery-management/
-│   ├── communication/
-│   └── README.md
-│
-│
-├── 07-DRONE-TECHNOLOGY/
-│   │
-│   ├── hardware/
-│   ├── firmware/
-│   ├── power-systems/
-│   ├── payload/
-│   ├── simulation/
-│   └── README.md
-│
-│
-├── 08-DOCUMENTATION/
-│   │
-│   ├── system-architecture/
-│   ├── technical-documentation/
-│   ├── research/
-│   ├── diagrams/
-│   ├── project-reports/
-│   └── README.md
-│
-│
-└── 09-DEMONSTRATIONS/
-    │
-    ├── screenshots/
-    ├── videos/
-    ├── simulations/
     └── README.md
 ```
 
@@ -1348,9 +1069,7 @@ Areas where contributions may be valuable include:
 - 3D Modelling.
 - Digital Twin Development.
 - Traffic Engineering.
-- Robotics.
 - Drone Technology.
-- Embedded Systems.
 - Solar Energy Systems.
 - Software Engineering.
 
@@ -1371,11 +1090,7 @@ For major changes, please open an issue before submitting a Pull Request.
 
 This project is intended to support open-source research, development and collaboration.
 
-The repository licence is specified in:
-
-[LICENSE](LICENSE)
-
-Please note that externally sourced geographical data, 3D models, vehicle assets and other third-party resources may have separate licensing and attribution requirements.
+The repository licence is specified in: [LICENSE](LICENSE)
 
 The repository licence does not automatically override third-party asset licences.
 
@@ -1383,7 +1098,7 @@ The repository licence does not automatically override third-party asset licence
 
 # 23. Disclaimer
 
-Aether Intelligence – Intelligent Traffic Management is an ongoing research, experimentation and prototype development project.
+Intelligent Traffic Management is an ongoing research, experimentation and prototype development project.
 
 The Digital Twin, traffic simulations, AI models, proposed traffic signal systems and drone-based infrastructure concepts are intended for research, demonstration and engineering evaluation.
 
@@ -1414,8 +1129,6 @@ The broader objective is to develop practical technological solutions through re
 
 This traffic management project represents one of the initiatives within the Aether Intelligence ecosystem.
 
-**Powering Smarter Decisions Beyond Limits.**
-
 ---
 
 **Project:** Intelligent Traffic Management & Smart Infrastructure Digital Twin
@@ -1425,8 +1138,6 @@ This traffic management project represents one of the initiatives within the Aet
 **Geographical Focus:** Polokwane, Limpopo, South Africa
 
 **Development Status:** Under Development
-
-**Repository:** [ADD GITHUB REPOSITORY LINK]
 
 **Portfolio:** https://senoamadi-judge.netlify.app/
 
@@ -1439,8 +1150,6 @@ This traffic management project represents one of the initiatives within the Aet
 <div align="center">
 
 ### AETHER INTELLIGENCE
-
-**Building intelligent systems. Exploring new possibilities. Engineering solutions for tomorrow.**
 
 *Powering Smarter Decisions Beyond Limits.*
 
