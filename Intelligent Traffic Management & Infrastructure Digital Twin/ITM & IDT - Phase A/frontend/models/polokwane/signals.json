@@ -1,0 +1,1814 @@
+{
+  "signals": [
+    {
+      "id": "sig_nm23_911373_29_453123",
+      "node_id": "nm23_911373_29_453123",
+      "lat": -23.9113729,
+      "lon": 29.4531233,
+      "osm_id": 49429338,
+      "cycle_s": 60,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 22
+        },
+        {
+          "state": "green",
+          "duration_s": 35
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_909370_29_451639",
+      "node_id": "nm23_909370_29_451639",
+      "lat": -23.9093696,
+      "lon": 29.4516394,
+      "osm_id": 49429346,
+      "cycle_s": 60,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 22
+        },
+        {
+          "state": "green",
+          "duration_s": 35
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_909178_29_452596",
+      "node_id": "nm23_909178_29_452596",
+      "lat": -23.9091784,
+      "lon": 29.4525956,
+      "osm_id": 249136820,
+      "cycle_s": 60,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 22
+        },
+        {
+          "state": "green",
+          "duration_s": 35
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_920777_29_452334",
+      "node_id": "nm23_920777_29_452334",
+      "lat": -23.9207767,
+      "lon": 29.452334,
+      "osm_id": 302816101,
+      "cycle_s": 60,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 22
+        },
+        {
+          "state": "green",
+          "duration_s": 35
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_905876_29_442065",
+      "node_id": "nm23_905876_29_442065",
+      "lat": -23.905876,
+      "lon": 29.4420645,
+      "osm_id": 304573022,
+      "cycle_s": 60,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 22
+        },
+        {
+          "state": "green",
+          "duration_s": 35
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_909748_29_449762",
+      "node_id": "nm23_909748_29_449762",
+      "lat": -23.9097485,
+      "lon": 29.4497625,
+      "osm_id": 304573495,
+      "cycle_s": 60,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 22
+        },
+        {
+          "state": "green",
+          "duration_s": 35
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_910667_29_456711",
+      "node_id": "nm23_910667_29_456711",
+      "lat": -23.9106674,
+      "lon": 29.4567114,
+      "osm_id": 304735341,
+      "cycle_s": 60,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 22
+        },
+        {
+          "state": "green",
+          "duration_s": 35
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_908456_29_456213",
+      "node_id": "nm23_908456_29_456213",
+      "lat": -23.9084563,
+      "lon": 29.4562132,
+      "osm_id": 304735342,
+      "cycle_s": 60,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 22
+        },
+        {
+          "state": "green",
+          "duration_s": 35
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_900355_29_450539",
+      "node_id": "nm23_900355_29_450539",
+      "lat": -23.900355,
+      "lon": 29.4505389,
+      "osm_id": 304735385,
+      "cycle_s": 60,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 22
+        },
+        {
+          "state": "green",
+          "duration_s": 35
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_900881_29_447742",
+      "node_id": "nm23_900881_29_447742",
+      "lat": -23.900881,
+      "lon": 29.4477421,
+      "osm_id": 304735430,
+      "cycle_s": 40,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 25
+        },
+        {
+          "state": "green",
+          "duration_s": 12
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_918573_29_451821",
+      "node_id": "nm23_918573_29_451821",
+      "lat": -23.9185731,
+      "lon": 29.4518211,
+      "osm_id": 305234726,
+      "cycle_s": 60,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 22
+        },
+        {
+          "state": "green",
+          "duration_s": 35
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_920065_29_438944",
+      "node_id": "nm23_920065_29_438944",
+      "lat": -23.9200646,
+      "lon": 29.4389436,
+      "osm_id": 305234729,
+      "cycle_s": 60,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 22
+        },
+        {
+          "state": "green",
+          "duration_s": 35
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_919545_29_446813",
+      "node_id": "nm23_919545_29_446813",
+      "lat": -23.9195447,
+      "lon": 29.4468125,
+      "osm_id": 305234741,
+      "cycle_s": 60,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 22
+        },
+        {
+          "state": "green",
+          "duration_s": 35
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_912312_29_448364",
+      "node_id": "nm23_912312_29_448364",
+      "lat": -23.9123121,
+      "lon": 29.4483644,
+      "osm_id": 305234762,
+      "cycle_s": 60,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 22
+        },
+        {
+          "state": "green",
+          "duration_s": 35
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_901155_29_458040",
+      "node_id": "nm23_901155_29_458040",
+      "lat": -23.901155,
+      "lon": 29.4580404,
+      "osm_id": 305352818,
+      "cycle_s": 60,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 22
+        },
+        {
+          "state": "green",
+          "duration_s": 35
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_903675_29_445368",
+      "node_id": "nm23_903675_29_445368",
+      "lat": -23.9036747,
+      "lon": 29.4453676,
+      "osm_id": 305352822,
+      "cycle_s": 60,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 22
+        },
+        {
+          "state": "green",
+          "duration_s": 35
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_904359_29_441739",
+      "node_id": "nm23_904359_29_441739",
+      "lat": -23.9043591,
+      "lon": 29.4417393,
+      "osm_id": 305352827,
+      "cycle_s": 60,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 22
+        },
+        {
+          "state": "green",
+          "duration_s": 35
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_904366_29_441615",
+      "node_id": "nm23_904366_29_441615",
+      "lat": -23.9043665,
+      "lon": 29.4416145,
+      "osm_id": 305352828,
+      "cycle_s": 60,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 22
+        },
+        {
+          "state": "green",
+          "duration_s": 35
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_905303_29_448710",
+      "node_id": "nm23_905303_29_448710",
+      "lat": -23.9053029,
+      "lon": 29.4487104,
+      "osm_id": 305352833,
+      "cycle_s": 60,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 22
+        },
+        {
+          "state": "green",
+          "duration_s": 35
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_906425_29_443001",
+      "node_id": "nm23_906425_29_443001",
+      "lat": -23.9064247,
+      "lon": 29.4430013,
+      "osm_id": 305352836,
+      "cycle_s": 60,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 22
+        },
+        {
+          "state": "green",
+          "duration_s": 35
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_905714_29_441938",
+      "node_id": "nm23_905714_29_441938",
+      "lat": -23.9057136,
+      "lon": 29.4419385,
+      "osm_id": 305352855,
+      "cycle_s": 60,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 22
+        },
+        {
+          "state": "green",
+          "duration_s": 35
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_905521_29_447764",
+      "node_id": "nm23_905521_29_447764",
+      "lat": -23.9055209,
+      "lon": 29.4477644,
+      "osm_id": 305352856,
+      "cycle_s": 60,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 22
+        },
+        {
+          "state": "green",
+          "duration_s": 35
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_909927_29_448788",
+      "node_id": "nm23_909927_29_448788",
+      "lat": -23.9099275,
+      "lon": 29.4487875,
+      "osm_id": 305352857,
+      "cycle_s": 60,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 22
+        },
+        {
+          "state": "green",
+          "duration_s": 35
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_901088_29_446728",
+      "node_id": "nm23_901088_29_446728",
+      "lat": -23.9010876,
+      "lon": 29.4467277,
+      "osm_id": 305352859,
+      "cycle_s": 40,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 25
+        },
+        {
+          "state": "green",
+          "duration_s": 12
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_903314_29_447241",
+      "node_id": "nm23_903314_29_447241",
+      "lat": -23.9033142,
+      "lon": 29.4472414,
+      "osm_id": 305352860,
+      "cycle_s": 60,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 22
+        },
+        {
+          "state": "green",
+          "duration_s": 35
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_908097_29_446363",
+      "node_id": "nm23_908097_29_446363",
+      "lat": -23.908097,
+      "lon": 29.4463634,
+      "osm_id": 370918163,
+      "cycle_s": 40,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 25
+        },
+        {
+          "state": "green",
+          "duration_s": 12
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_913600_29_453591",
+      "node_id": "nm23_913600_29_453591",
+      "lat": -23.9136002,
+      "lon": 29.453591,
+      "osm_id": 445022867,
+      "cycle_s": 40,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 25
+        },
+        {
+          "state": "green",
+          "duration_s": 12
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_912847_29_457245",
+      "node_id": "nm23_912847_29_457245",
+      "lat": -23.9128466,
+      "lon": 29.4572452,
+      "osm_id": 445023123,
+      "cycle_s": 40,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 25
+        },
+        {
+          "state": "green",
+          "duration_s": 12
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_914150_29_450762",
+      "node_id": "nm23_914150_29_450762",
+      "lat": -23.9141504,
+      "lon": 29.4507623,
+      "osm_id": 445023124,
+      "cycle_s": 60,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 22
+        },
+        {
+          "state": "green",
+          "duration_s": 35
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_915788_29_454155",
+      "node_id": "nm23_915788_29_454155",
+      "lat": -23.9157883,
+      "lon": 29.4541553,
+      "osm_id": 445023153,
+      "cycle_s": 40,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 25
+        },
+        {
+          "state": "green",
+          "duration_s": 12
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_917591_29_456556",
+      "node_id": "nm23_917591_29_456556",
+      "lat": -23.9175914,
+      "lon": 29.456556,
+      "osm_id": 445023674,
+      "cycle_s": 60,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 22
+        },
+        {
+          "state": "green",
+          "duration_s": 35
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_917987_29_454652",
+      "node_id": "nm23_917987_29_454652",
+      "lat": -23.9179866,
+      "lon": 29.454652,
+      "osm_id": 445023687,
+      "cycle_s": 60,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 22
+        },
+        {
+          "state": "green",
+          "duration_s": 35
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_917286_29_458276",
+      "node_id": "nm23_917286_29_458276",
+      "lat": -23.9172864,
+      "lon": 29.4582757,
+      "osm_id": 445023688,
+      "cycle_s": 60,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 22
+        },
+        {
+          "state": "green",
+          "duration_s": 35
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_911003_29_455024",
+      "node_id": "nm23_911003_29_455024",
+      "lat": -23.9110027,
+      "lon": 29.4550243,
+      "osm_id": 460201919,
+      "cycle_s": 60,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 22
+        },
+        {
+          "state": "green",
+          "duration_s": 35
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_911183_29_454086",
+      "node_id": "nm23_911183_29_454086",
+      "lat": -23.9111829,
+      "lon": 29.4540862,
+      "osm_id": 460201920,
+      "cycle_s": 60,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 22
+        },
+        {
+          "state": "green",
+          "duration_s": 35
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_913369_29_454595",
+      "node_id": "nm23_913369_29_454595",
+      "lat": -23.9133689,
+      "lon": 29.4545951,
+      "osm_id": 460201921,
+      "cycle_s": 40,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 25
+        },
+        {
+          "state": "green",
+          "duration_s": 12
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_910011_29_460098",
+      "node_id": "nm23_910011_29_460098",
+      "lat": -23.9100108,
+      "lon": 29.4600977,
+      "osm_id": 460201924,
+      "cycle_s": 60,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 22
+        },
+        {
+          "state": "green",
+          "duration_s": 35
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_905557_29_459068",
+      "node_id": "nm23_905557_29_459068",
+      "lat": -23.9055566,
+      "lon": 29.4590677,
+      "osm_id": 460201937,
+      "cycle_s": 60,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 22
+        },
+        {
+          "state": "green",
+          "duration_s": 35
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_906218_29_455691",
+      "node_id": "nm23_906218_29_455691",
+      "lat": -23.9062175,
+      "lon": 29.4556909,
+      "osm_id": 460201939,
+      "cycle_s": 40,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 25
+        },
+        {
+          "state": "green",
+          "duration_s": 12
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_906968_29_452057",
+      "node_id": "nm23_906968_29_452057",
+      "lat": -23.906968,
+      "lon": 29.452057,
+      "osm_id": 460201942,
+      "cycle_s": 60,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 22
+        },
+        {
+          "state": "green",
+          "duration_s": 35
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_907157_29_451103",
+      "node_id": "nm23_907157_29_451103",
+      "lat": -23.9071567,
+      "lon": 29.4511028,
+      "osm_id": 460201943,
+      "cycle_s": 60,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 22
+        },
+        {
+          "state": "green",
+          "duration_s": 35
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_907527_29_449236",
+      "node_id": "nm23_907527_29_449236",
+      "lat": -23.9075266,
+      "lon": 29.4492356,
+      "osm_id": 460201944,
+      "cycle_s": 40,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 25
+        },
+        {
+          "state": "green",
+          "duration_s": 12
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_904933_29_450610",
+      "node_id": "nm23_904933_29_450610",
+      "lat": -23.9049333,
+      "lon": 29.4506104,
+      "osm_id": 460201946,
+      "cycle_s": 60,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 22
+        },
+        {
+          "state": "green",
+          "duration_s": 35
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_904754_29_451560",
+      "node_id": "nm23_904754_29_451560",
+      "lat": -23.9047539,
+      "lon": 29.4515603,
+      "osm_id": 460201947,
+      "cycle_s": 60,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 22
+        },
+        {
+          "state": "green",
+          "duration_s": 35
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_904578_29_452512",
+      "node_id": "nm23_904578_29_452512",
+      "lat": -23.9045783,
+      "lon": 29.4525124,
+      "osm_id": 460201948,
+      "cycle_s": 40,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 25
+        },
+        {
+          "state": "green",
+          "duration_s": 12
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_904395_29_453468",
+      "node_id": "nm23_904395_29_453468",
+      "lat": -23.9043952,
+      "lon": 29.4534678,
+      "osm_id": 460201949,
+      "cycle_s": 40,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 25
+        },
+        {
+          "state": "green",
+          "duration_s": 12
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_904046_29_455161",
+      "node_id": "nm23_904046_29_455161",
+      "lat": -23.9040461,
+      "lon": 29.4551611,
+      "osm_id": 460201950,
+      "cycle_s": 40,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 25
+        },
+        {
+          "state": "green",
+          "duration_s": 12
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_903724_29_456855",
+      "node_id": "nm23_903724_29_456855",
+      "lat": -23.9037237,
+      "lon": 29.4568549,
+      "osm_id": 460201951,
+      "cycle_s": 40,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 25
+        },
+        {
+          "state": "green",
+          "duration_s": 12
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_903372_29_458553",
+      "node_id": "nm23_903372_29_458553",
+      "lat": -23.9033718,
+      "lon": 29.4585527,
+      "osm_id": 460201952,
+      "cycle_s": 60,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 22
+        },
+        {
+          "state": "green",
+          "duration_s": 35
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_901845_29_454643",
+      "node_id": "nm23_901845_29_454643",
+      "lat": -23.9018453,
+      "lon": 29.4546434,
+      "osm_id": 460201962,
+      "cycle_s": 60,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 22
+        },
+        {
+          "state": "green",
+          "duration_s": 35
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_902201_29_452980",
+      "node_id": "nm23_902201_29_452980",
+      "lat": -23.9022014,
+      "lon": 29.45298,
+      "osm_id": 460201963,
+      "cycle_s": 40,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 25
+        },
+        {
+          "state": "green",
+          "duration_s": 12
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_902360_29_451997",
+      "node_id": "nm23_902360_29_451997",
+      "lat": -23.9023603,
+      "lon": 29.4519974,
+      "osm_id": 460201964,
+      "cycle_s": 40,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 25
+        },
+        {
+          "state": "green",
+          "duration_s": 12
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_902542_29_451054",
+      "node_id": "nm23_902542_29_451054",
+      "lat": -23.9025421,
+      "lon": 29.4510544,
+      "osm_id": 460201965,
+      "cycle_s": 60,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 22
+        },
+        {
+          "state": "green",
+          "duration_s": 35
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_902741_29_450099",
+      "node_id": "nm23_902741_29_450099",
+      "lat": -23.9027414,
+      "lon": 29.4500991,
+      "osm_id": 460201966,
+      "cycle_s": 60,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 22
+        },
+        {
+          "state": "green",
+          "duration_s": 35
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_903122_29_448196",
+      "node_id": "nm23_903122_29_448196",
+      "lat": -23.9031223,
+      "lon": 29.4481961,
+      "osm_id": 460201967,
+      "cycle_s": 60,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 22
+        },
+        {
+          "state": "green",
+          "duration_s": 35
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_905905_29_445863",
+      "node_id": "nm23_905905_29_445863",
+      "lat": -23.9059055,
+      "lon": 29.4458625,
+      "osm_id": 460201968,
+      "cycle_s": 60,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 22
+        },
+        {
+          "state": "green",
+          "duration_s": 35
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_908796_29_454515",
+      "node_id": "nm23_908796_29_454515",
+      "lat": -23.9087959,
+      "lon": 29.4545147,
+      "osm_id": 460201970,
+      "cycle_s": 60,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 22
+        },
+        {
+          "state": "green",
+          "duration_s": 35
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_908988_29_453544",
+      "node_id": "nm23_908988_29_453544",
+      "lat": -23.9089882,
+      "lon": 29.4535436,
+      "osm_id": 460201971,
+      "cycle_s": 60,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 22
+        },
+        {
+          "state": "green",
+          "duration_s": 35
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_908120_29_457898",
+      "node_id": "nm23_908120_29_457898",
+      "lat": -23.9081197,
+      "lon": 29.4578976,
+      "osm_id": 460201972,
+      "cycle_s": 60,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 22
+        },
+        {
+          "state": "green",
+          "duration_s": 35
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_907784_29_459583",
+      "node_id": "nm23_907784_29_459583",
+      "lat": -23.9077844,
+      "lon": 29.4595834,
+      "osm_id": 460201973,
+      "cycle_s": 60,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 22
+        },
+        {
+          "state": "green",
+          "duration_s": 35
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_910328_29_458391",
+      "node_id": "nm23_910328_29_458391",
+      "lat": -23.9103284,
+      "lon": 29.4583905,
+      "osm_id": 460201981,
+      "cycle_s": 60,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 22
+        },
+        {
+          "state": "green",
+          "duration_s": 35
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_911934_29_450254",
+      "node_id": "nm23_911934_29_450254",
+      "lat": -23.9119338,
+      "lon": 29.450254,
+      "osm_id": 460201982,
+      "cycle_s": 60,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 22
+        },
+        {
+          "state": "green",
+          "duration_s": 35
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_910296_29_446895",
+      "node_id": "nm23_910296_29_446895",
+      "lat": -23.9102963,
+      "lon": 29.4468946,
+      "osm_id": 460201983,
+      "cycle_s": 60,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 22
+        },
+        {
+          "state": "green",
+          "duration_s": 35
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_909565_29_450688",
+      "node_id": "nm23_909565_29_450688",
+      "lat": -23.9095651,
+      "lon": 29.4506877,
+      "osm_id": 495942078,
+      "cycle_s": 60,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 22
+        },
+        {
+          "state": "green",
+          "duration_s": 35
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_905705_29_446820",
+      "node_id": "nm23_905705_29_446820",
+      "lat": -23.905705,
+      "lon": 29.4468201,
+      "osm_id": 495942102,
+      "cycle_s": 60,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 22
+        },
+        {
+          "state": "green",
+          "duration_s": 35
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_910116_29_447845",
+      "node_id": "nm23_910116_29_447845",
+      "lat": -23.910116,
+      "lon": 29.447845,
+      "osm_id": 495942105,
+      "cycle_s": 60,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 22
+        },
+        {
+          "state": "green",
+          "duration_s": 35
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_923659_29_434457",
+      "node_id": "nm23_923659_29_434457",
+      "lat": -23.9236594,
+      "lon": 29.4344571,
+      "osm_id": 665775686,
+      "cycle_s": 60,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 22
+        },
+        {
+          "state": "green",
+          "duration_s": 35
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_914485_29_442651",
+      "node_id": "nm23_914485_29_442651",
+      "lat": -23.9144848,
+      "lon": 29.4426506,
+      "osm_id": 665787887,
+      "cycle_s": 60,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 22
+        },
+        {
+          "state": "green",
+          "duration_s": 35
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_917144_29_442403",
+      "node_id": "nm23_917144_29_442403",
+      "lat": -23.9171442,
+      "lon": 29.4424029,
+      "osm_id": 814781404,
+      "cycle_s": 60,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 22
+        },
+        {
+          "state": "green",
+          "duration_s": 35
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_914393_29_442722",
+      "node_id": "nm23_914393_29_442722",
+      "lat": -23.914393,
+      "lon": 29.4427215,
+      "osm_id": 814781423,
+      "cycle_s": 60,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 22
+        },
+        {
+          "state": "green",
+          "duration_s": 35
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_916979_29_442218",
+      "node_id": "nm23_916979_29_442218",
+      "lat": -23.9169793,
+      "lon": 29.4422181,
+      "osm_id": 814781434,
+      "cycle_s": 60,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 22
+        },
+        {
+          "state": "green",
+          "duration_s": 35
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_923487_29_434299",
+      "node_id": "nm23_923487_29_434299",
+      "lat": -23.9234868,
+      "lon": 29.4342989,
+      "osm_id": 823749052,
+      "cycle_s": 60,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 22
+        },
+        {
+          "state": "green",
+          "duration_s": 35
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_919965_29_438716",
+      "node_id": "nm23_919965_29_438716",
+      "lat": -23.9199654,
+      "lon": 29.4387155,
+      "osm_id": 823749082,
+      "cycle_s": 60,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 22
+        },
+        {
+          "state": "green",
+          "duration_s": 35
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_909064_29_440846",
+      "node_id": "nm23_909064_29_440846",
+      "lat": -23.9090644,
+      "lon": 29.4408461,
+      "osm_id": 1158871011,
+      "cycle_s": 60,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 22
+        },
+        {
+          "state": "green",
+          "duration_s": 35
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_909024_29_440739",
+      "node_id": "nm23_909024_29_440739",
+      "lat": -23.9090239,
+      "lon": 29.4407389,
+      "osm_id": 1158871027,
+      "cycle_s": 60,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 22
+        },
+        {
+          "state": "green",
+          "duration_s": 35
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_914359_29_442337",
+      "node_id": "nm23_914359_29_442337",
+      "lat": -23.9143594,
+      "lon": 29.4423369,
+      "osm_id": 1327390602,
+      "cycle_s": 40,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 25
+        },
+        {
+          "state": "green",
+          "duration_s": 12
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_900509_29_449578",
+      "node_id": "nm23_900509_29_449578",
+      "lat": -23.9005089,
+      "lon": 29.4495781,
+      "osm_id": 1747344922,
+      "cycle_s": 60,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 22
+        },
+        {
+          "state": "green",
+          "duration_s": 35
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_901512_29_456343",
+      "node_id": "nm23_901512_29_456343",
+      "lat": -23.9015118,
+      "lon": 29.4563426,
+      "osm_id": 1747344923,
+      "cycle_s": 40,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 25
+        },
+        {
+          "state": "green",
+          "duration_s": 12
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_919630_29_446852",
+      "node_id": "nm23_919630_29_446852",
+      "lat": -23.9196298,
+      "lon": 29.4468516,
+      "osm_id": 3820109125,
+      "cycle_s": 60,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 22
+        },
+        {
+          "state": "green",
+          "duration_s": 35
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_920125_29_438858",
+      "node_id": "nm23_920125_29_438858",
+      "lat": -23.9201254,
+      "lon": 29.4388584,
+      "osm_id": 3820109137,
+      "cycle_s": 60,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 22
+        },
+        {
+          "state": "green",
+          "duration_s": 35
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_919646_29_446778",
+      "node_id": "nm23_919646_29_446778",
+      "lat": -23.9196457,
+      "lon": 29.4467776,
+      "osm_id": 7220683360,
+      "cycle_s": 60,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 22
+        },
+        {
+          "state": "green",
+          "duration_s": 35
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    },
+    {
+      "id": "sig_nm23_919559_29_446742",
+      "node_id": "nm23_919559_29_446742",
+      "lat": -23.9195592,
+      "lon": 29.4467415,
+      "osm_id": 7220683365,
+      "cycle_s": 60,
+      "phases": [
+        {
+          "state": "red",
+          "duration_s": 22
+        },
+        {
+          "state": "green",
+          "duration_s": 35
+        },
+        {
+          "state": "amber",
+          "duration_s": 3
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "count": 82,
+    "snap_tolerance_m": 25.0,
+    "source": "osm (traffic_signals nodes)",
+    "note": "Phase timing is a template scaled by road class; OSM carries signal locations but not signal plans."
+  }
+}

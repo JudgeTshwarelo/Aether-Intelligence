@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Holiness Companion Church — Sermon Library</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===================== HEADER ===================== -->
+<header class="site-header">
+  <div class="brand">
+    <div class="brand-mark" aria-hidden="true">✝</div>
+    <div class="brand-text">
+      <span class="brand-name">Holiness Companion</span>
+      <span class="brand-sub">Church &amp; Ministries</span>
+    </div>
+  </div>
+
+  <div class="search-wrap">
+    <i class="fa-solid fa-magnifying-glass search-icon" aria-hidden="true"></i>
+    <input id="searchInput" class="search-bar" type="text" placeholder="Search sermons, speakers, topics…" autocomplete="off">
+  </div>
+
+  <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+    <i class="fa-solid fa-bars"></i>
+  </button>
+</header>
+
+<!-- ===================== MAIN ===================== -->
+<main class="layout">
+
+  <section class="hero">
+    <div class="hero-text">
+      <span class="eyebrow">This Week's Word</span>
+      <h1 id="heroTitle">Walking In Holiness</h1>
+      <p id="heroSpeaker" class="hero-speaker">Pastor Moloto Baloyi</p>
+      <button class="hero-play" id="heroPlayBtn">
+        <i class="fa-solid fa-play"></i> Play Sermon
+      </button>
+    </div>
+    <div class="hero-art" id="heroArt">
+      <div class="disc" id="discWrap">
+        <img id="heroImage" src="images/sermon1.jpg" alt="Sermon artwork">
+        <svg class="disc-ring" viewBox="0 0 200 200">
+          <circle class="ring-track" cx="100" cy="100" r="94"></circle>
+          <circle class="ring-fill" id="heroRing" cx="100" cy="100" r="94"></circle>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section class="library">
+    <div class="library-head">
+      <h2>Sermon Library</h2>
+      <span class="count-label" id="resultCount">6 messages</span>
+    </div>
+    <div class="playlist-grid" id="playlistGrid"><!-- injected by script.js --></div>
+    <p class="no-results" id="noResults" hidden>No sermons match that search.</p>
+  </section>
+</main>
+
+<!-- ===================== PLAYER BAR ===================== -->
+<footer class="player-bar" id="playerBar">
+
+  <div class="progress-row">
+    <span class="time current" id="currentTime">00:00</span>
+    <div class="progress-bar" id="progressBar">
+      <div class="progress-buffer"></div>
+      <div class="progress" id="progress"></div>
+      <div class="progress-handle" id="progressHandle"></div>
+    </div>
+    <span class="time duration" id="duration">00:00</span>
+  </div>
+
+  <div class="player-row">
+
+    <div class="now-playing">
+      <div class="np-art" id="npArt">
+        <img id="coverImage" src="images/sermon1.jpg" alt="">
+      </div>
+      <div class="np-text">
+        <p class="np-title" id="sermonTitle">Walking In Holiness</p>
+        <p class="np-speaker" id="sermonSpeaker">Pastor Moloto Baloyi</p>
+      </div>
+      <button class="icon-btn like-btn" id="likeBtn" aria-label="Like">
+        <i class="fa-regular fa-heart"></i>
+      </button>
+    </div>
+
+    <div class="transport">
+      <button class="icon-btn" id="shuffleBtn" aria-label="Shuffle">
+        <i class="fa-solid fa-shuffle"></i>
+      </button>
+      <button class="icon-btn" id="prevBtn" aria-label="Previous">
+        <i class="fa-solid fa-backward-step"></i>
+      </button>
+      <button class="icon-btn play-toggle" id="playBtn" aria-label="Play">
+        <i class="fa-solid fa-play"></i>
+      </button>
+      <button class="icon-btn" id="nextBtn" aria-label="Next">
+        <i class="fa-solid fa-forward-step"></i>
+      </button>
+      <button class="icon-btn" id="repeatBtn" aria-label="Repeat">
+        <i class="fa-solid fa-repeat"></i>
+      </button>
+    </div>
+
+    <div class="aux-controls">
+      <div class="speed-wrap">
+        <button class="icon-btn speed-btn" id="speedBtn">1×</button>
+        <div class="speed-menu" id="speedMenu">
+          <button data-speed="0.5">0.5×</button>
+          <button data-speed="1" class="active">1×</button>
+          <button data-speed="1.25">1.25×</button>
+          <button data-speed="1.5">1.5×</button>
+          <button data-speed="2">2×</button>
+        </div>
+      </div>
+
+      <button class="icon-btn" id="downloadBtn" aria-label="Download">
+        <i class="fa-solid fa-download"></i>
+      </button>
+
+      <div class="share-wrap">
+        <button class="icon-btn" id="shareBtn" aria-label="Share">
+          <i class="fa-solid fa-share-nodes"></i>
+        </button>
+        <div class="share-menu" id="shareMenu">
+          <button data-share="whatsapp"><i class="fa-brands fa-whatsapp"></i> WhatsApp</button>
+          <button data-share="facebook"><i class="fa-brands fa-facebook"></i> Facebook</button>
+          <button data-share="copy"><i class="fa-solid fa-link"></i> Copy Link</button>
+        </div>
+      </div>
+
+      <div class="volume-wrap">
+        <button class="icon-btn" id="volumeIcon" aria-label="Mute">
+          <i class="fa-solid fa-volume-high"></i>
+        </button>
+        <input id="volumeSlider" type="range" min="0" max="1" step="0.01" value="1">
+      </div>
+
+      <button class="icon-btn mini-toggle" id="miniToggle" aria-label="Expand">
+        <i class="fa-solid fa-chevron-down"></i>
+      </button>
+    </div>
+  </div>
+</footer>
+
+<audio id="audio" preload="metadata"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
