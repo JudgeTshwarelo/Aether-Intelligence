@@ -8,10 +8,7 @@ A project exploring how Artificial Intelligence, Machine Learning, 3D Digital Tw
 
 ---
 
-<!-- PROJECT HERO IMAGE -->
 <div align="center">
-
-  <!-- ADD YOUR PROJECT BANNER / DIGITAL TWIN SCREENSHOT HERE -->
 
   ![Aether Intelligent Traffic Management System](images/traffic-digital-twin-banner.png)
 
@@ -214,9 +211,7 @@ Rather than attempting to represent an entire city or province, the project begi
 
 ![Polokwane Study Area](images/polokwane-study-area.png)
 
-**Geographical Data Source:** [ADD OPEN-SOURCE MAP SOURCE LINK]
-
-**Study Area / Map Download:** [ADD MAP DOWNLOAD LINK]
+**Geographical Data Source:** [Urban Export](https://urban-export.ildar.space/)
 
 ---
 
@@ -232,9 +227,7 @@ The initial geographical data is obtained from an open-source mapping platform.
 
 The selected road network and surrounding geographical information are extracted for use in the Digital Twin.
 
-**Open-Source Mapping Platform:** [ADD SOURCE LINK]
-
-**Downloaded Geographical Data:** [ADD DOWNLOAD LINK]
+**Open-Source Mapping Platform:** [Urban Export](https://urban-export.ildar.space/)
 
 ## 6.2 3D Model Conversion
 
@@ -251,11 +244,6 @@ The development workflow involves:
 
 **3D Conversion Tool:** [Blender](https://www.blender.org/)
 
-**FBX Source / Export Tool:** [ADD TOOL LINK]
-
-**Blender Project File:** [ADD .BLEND FILE LINK]
-
-**Exported GLB Environment:** [ADD GLB FILE LINK]
 
 ## 6.3 Vehicle Models
 
@@ -265,11 +253,7 @@ These models provide the visual assets required to represent different vehicles 
 
 The vehicle assets are imported and integrated into the 3D environment.
 
-**3D Vehicle Asset Source:** [ADD WEBSITE LINK]
-
-**Downloaded Vehicle Models:** [ADD DOWNLOAD LINK]
-
-**Vehicle Asset Documentation:** [ADD DOCUMENTATION LINK]
+**Downloaded Vehicle Models:** [Car Models](https://free3d.com/3d-model/)
 
 > All external 3D assets must retain their applicable licences and attribution requirements.
 
@@ -278,8 +262,6 @@ The vehicle assets are imported and integrated into the 3D environment.
 The final 3D environment provides the foundation for representing traffic conditions and infrastructure information.
 
 The objective is to move beyond a static 3D model towards an interactive environment where traffic information can be visualised and analysed.
-
-<!-- ADD DIGITAL TWIN SCREENSHOT HERE -->
 
 ![Traffic Digital Twin Environment](images/traffic-digital-twin.png)
 
@@ -411,33 +393,6 @@ Machine Learning models can then be evaluated using appropriate historical and o
 ## 8.3 Computer Vision Integration
 
 Computer Vision can provide additional traffic information through camera-based monitoring.
-
-A potential workflow:
-
-```text
-CAMERA INPUT
-     |
-     v
-VIDEO FRAME PROCESSING
-     |
-     v
-VEHICLE DETECTION
-     |
-     v
-VEHICLE TRACKING
-     |
-     v
-TRAFFIC COUNTING
-     |
-     v
-DENSITY ESTIMATION
-     |
-     v
-TRAFFIC ANALYSIS
-     |
-     v
-DIGITAL TWIN
-```
 
 Potential technologies include:
 
@@ -727,7 +682,97 @@ The proposed structure is:
 ```text
 AETHER-INTELLIGENCE-TRAFFIC-MANAGEMENT/
 │
-    └── README.md
+│   README.md
+│   structure.txt
+│   
+├───backend
+│   │   main.py
+│   │   __init__.py
+│   │   
+│   ├───geo
+│   │   │   road_network.py
+│   │   │   signals.py
+│   │   │   
+│   │   └───__pycache__
+│   │           road_network.cpython-312.pyc
+│   │           road_network.cpython-313.pyc
+│   │           signals.cpython-313.pyc
+│   │           
+│   ├───intelligence
+│   │   │   congestion.py
+│   │   │   __init__.py
+│   │   │   
+│   │   └───__pycache__
+│   │           congestion.cpython-313.pyc
+│   │           __init__.cpython-312.pyc
+│   │           __init__.cpython-313.pyc
+│   │           
+│   ├───simulation
+│   │   │   __init__.py
+│   │   │   
+│   │   └───__pycache__
+│   │           car.cpython-312.pyc
+│   │           traffic.cpython-312.pyc
+│   │           traffic.cpython-313.pyc
+│   │           __init__.cpython-312.pyc
+│   │           __init__.cpython-313.pyc
+│   │           
+│   └───__pycache__
+│           main.cpython-312.pyc
+│           main.cpython-313.pyc
+│           __init__.cpython-312.pyc
+│           __init__.cpython-313.pyc
+│           
+├───frontend
+│   │   index.html
+│   │   
+│   ├───cars
+│   │       2010_lamborghini_sesto_elemento_-_scpd_police.glb
+│   │       64 Truck.glb
+│   │       DAF Truck.glb
+│   │       Formula F1.glb
+│   │       Mercedes Benz.glb
+│   │       police_car.glb
+│   │       
+│   ├───css
+│   │       style.css
+│   │       
+│   ├───files
+│   │       aether-logo.png
+│   │       capetown drive.mp4
+│   │       gauteng drive.mp4
+│   │       
+│   ├───js
+│   │       car-mesh.js
+│   │       cars.js
+│   │       city-loader.js
+│   │       congestion-overlay.js
+│   │       digital-twin.js
+│   │       main.js
+│   │       map-click.js
+│   │       materials.js
+│   │       procedural-map.js
+│   │       roads-overlay.js
+│   │       traffic-lights.js
+│   │       ui.js
+│   │       
+│   └───models
+│       │   locations.json
+│       │   
+│       └───polokwane
+│               meta.json
+│               osm_raw.json
+│               polokwane-road.glb
+│               roads.json
+│               roads_osm.geojson
+│               signals.json
+│               signals_osm.geojson
+│               
+└───tools
+        build_roads_json.py
+        build_signals_json.py
+        extract_roads.py
+        fetch_osm_roads.py
 ```
 
 *This is the proposed repository organisation. Folder names and files can be adjusted to match the actual implementation.*
@@ -745,7 +790,6 @@ Before running the project, ensure that the following tools are installed:
 | Software | Purpose |
 |---|---|
 | Python | Backend and AI development |
-| Node.js | JavaScript development and tooling |
 | Git | Version control |
 | Blender | 3D model processing |
 | Visual Studio Code | Development environment |
@@ -807,14 +851,6 @@ Navigate to the frontend directory:
 cd 02-DIGITAL-TWIN/frontend
 ```
 
-If the frontend uses Node.js dependencies:
-
-```bash
-npm install
-```
-
-*The exact installation commands must be updated to match the actual frontend implementation.*
-
 ---
 
 # 16. Running the Project
@@ -837,6 +873,12 @@ Activate the virtual environment and run:
 uvicorn main:app --reload
 ```
 
+or
+
+```bash
+py -m uvicorn backend.main:app --reload
+```
+
 If the FastAPI backend is implemented using this entry point, the development server will be available at:
 
 ```text
@@ -848,18 +890,6 @@ API documentation:
 ```text
 http://127.0.0.1:8000/docs
 ```
-
-## 16.2 Start the Frontend
-
-Navigate to the frontend directory.
-
-For a configured Node.js application:
-
-```bash
-npm run dev
-```
-
-Alternatively, if the frontend is a static HTML application, open the appropriate application through a local development server.
 
 ## 16.3 Start the Digital Twin
 
