@@ -10,7 +10,7 @@ A project exploring how Artificial Intelligence, Machine Learning, 3D Digital Tw
 
 <div align="center">
 
-  ![Aether Intelligent Traffic Management System](Intelligent Traffic Management & Infrastructure Digital Twin/Files/Screenshot 2026-12-11 010606.png)
+  ![Aether Intelligent Traffic Management System](Intelligent%20Traffic%20Management%20%26%20Infrastructure%20Digital%20Twin/Files/Screenshot%202026-12-11%20010606.png)
 
   **A Digital Twin approach to intelligent traffic management and resilient urban infrastructure.**
 
