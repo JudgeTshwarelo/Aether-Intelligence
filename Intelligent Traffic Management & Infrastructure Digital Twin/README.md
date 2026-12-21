@@ -10,7 +10,7 @@ A project exploring how Artificial Intelligence, Machine Learning, 3D Digital Tw
 
 <div align="center">
 
-  ![Aether Intelligent Traffic Management System](images/traffic-digital-twin-banner.png)
+  ![Aether Intelligent Traffic Management System](Intelligent Traffic Management & Infrastructure Digital Twin/Files/Screenshot 2026-12-11 010606.png)
 
   **A Digital Twin approach to intelligent traffic management and resilient urban infrastructure.**
 
@@ -209,7 +209,7 @@ Rather than attempting to represent an entire city or province, the project begi
 
 <!-- ADD STUDY AREA MAP IMAGE HERE -->
 
-![Polokwane Study Area](images/polokwane-study-area.png)
+![Polokwane Study Area](Intelligent Traffic Management & Infrastructure Digital Twin/Files/Screenshot 2026-12-01 190328.png)
 
 **Geographical Data Source:** [Urban Export](https://urban-export.ildar.space/)
 
