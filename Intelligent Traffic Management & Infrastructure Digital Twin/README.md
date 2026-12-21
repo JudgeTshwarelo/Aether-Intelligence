@@ -1019,9 +1019,13 @@ This traffic management project represents one of the initiatives within the Aet
 
 **Project Demonstration:** https://www.tiktok.com/@instigatoral_prodidy
 
-**Contact / Collaboration:** Tshwarelo Judge - baloyijudge@gmail.com
-                             Sarah Suprise - sarahsuprise0@gmail.com
-                             Tumishi Renee - Tumishorenee62@gmail.com
+**Contact / Collaboration:** 
+
+Tshwarelo Judge - baloyijudge@gmail.com
+
+Sarah Suprise - sarahsuprise0@gmail.com
+
+Tumishi Renee - Tumishorenee62@gmail.com
 
 ---
 
