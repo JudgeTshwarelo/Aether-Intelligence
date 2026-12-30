@@ -1,0 +1,21 @@
+{
+  "id": "polokwane",
+  "name": "Polokwane CBD",
+  "center": { "lat": -23.9117, "lon": 29.4473 },
+  "map_model": {
+    "file": "polokwane-road.glb",
+    "center": { "lat": -23.9117, "lon": 29.4473 },
+    "metres_per_unit": 1
+  },
+  "bounds": {
+    "south": -23.923804215668536,
+    "west":  29.434152130697374,
+    "north": -23.899595784331463,
+    "east":  29.460447869302623
+  },
+  "extent_m": 2230.0,
+  "size_km": 4.97,
+  "source": "OpenStreetMap road network"
+}
+
+
